@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D404BE081472C83200B570AF /* ScriptingBridge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D404BE071472C83200B570AF /* ScriptingBridge.framework */; settings = {ATTRIBUTES = (Required, ); }; };
+		D41DBC4F1520C11600AB06B1 /* EqualizerIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = D41DBC4E1520C11600AB06B1 /* EqualizerIcon.png */; };
+		D4239676148564800072DE1F /* QSMusicPrefPane.xib in Resources */ = {isa = PBXBuildFile; fileRef = D4239675148564800072DE1F /* QSMusicPrefPane.xib */; };
+		D431C59B17A7F9D60005D5F8 /* QSMusicSelectionSource.m in Sources */ = {isa = PBXBuildFile; fileRef = D431C59A17A7F9D60005D5F8 /* QSMusicSelectionSource.m */; };
+		D47588DF27D1BA570060356C /* MusicKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D47588DE27D1BA570060356C /* MusicKit.framework */; };
+		D47588E327D1BAB20060356C /* QSFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D47588E227D1BAB20060356C /* QSFoundation.framework */; };
+		D483ACA71A2EC36B00BD8152 /* airplay.png in Resources */ = {isa = PBXBuildFile; fileRef = D483ACA61A2EC36B00BD8152 /* airplay.png */; };
+		D4CE66871489618C009D2494 /* MusicStop.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66811489618C009D2494 /* MusicStop.icns */; };
+		D4CE66881489618C009D2494 /* MusicPrevious.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66821489618C009D2494 /* MusicPrevious.icns */; };
+		D4CE66891489618C009D2494 /* MusicPlay-Pause.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66831489618C009D2494 /* MusicPlay-Pause.icns */; };
+		D4CE668A1489618C009D2494 /* MusicPlay.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66841489618C009D2494 /* MusicPlay.icns */; };
+		D4CE668B1489618C009D2494 /* MusicPause.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66851489618C009D2494 /* MusicPause.icns */; };
+		D4CE668C1489618C009D2494 /* MusicNext.icns in Resources */ = {isa = PBXBuildFile; fileRef = D4CE66861489618C009D2494 /* MusicNext.icns */; };
+		E128E0EB070348F100B34075 /* QSPreset.name.strings in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFADF07007BA400FAFE2A /* QSPreset.name.strings */; };
+		E1B9F7E907A2B18600B4017B /* QSMusicDatabase.h in Resources */ = {isa = PBXBuildFile; fileRef = E1B9F7E707A2B18600B4017B /* QSMusicDatabase.h */; };
+		E1B9F7EA07A2B18600B4017B /* QSMusicDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = E1B9F7E807A2B18600B4017B /* QSMusicDatabase.m */; };
+		E1B9F7EF07A2B21A00B4017B /* QSMusicActionProvider.h in Resources */ = {isa = PBXBuildFile; fileRef = E1B9F7ED07A2B21A00B4017B /* QSMusicActionProvider.h */; };
+		E1B9F7F007A2B21A00B4017B /* QSMusicActionProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = E1B9F7EE07A2B21A00B4017B /* QSMusicActionProvider.m */; };
+		E1B9FA1107A2C76300B4017B /* QSMusicBridge.h in Resources */ = {isa = PBXBuildFile; fileRef = E1B9FA0F07A2C76300B4017B /* QSMusicBridge.h */; };
+		E1B9FA1207A2C76300B4017B /* QSMusicBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E1B9FA1007A2C76300B4017B /* QSMusicBridge.m */; };
+		E1DAFAF707007BA400FAFE2A /* QSMusicPrefPane.m in Sources */ = {isa = PBXBuildFile; fileRef = E1DAFAD507007BA400FAFE2A /* QSMusicPrefPane.m */; };
+		E1DAFAF907007BA400FAFE2A /* QSMusicSource.m in Sources */ = {isa = PBXBuildFile; fileRef = E1DAFAD707007BA400FAFE2A /* QSMusicSource.m */; };
+		E1DAFAFA07007BA400FAFE2A /* QSAction.commandFormat.strings in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAD907007BA400FAFE2A /* QSAction.commandFormat.strings */; };
+		E1DAFAFB07007BA400FAFE2A /* QSAction.name.strings in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFADB07007BA400FAFE2A /* QSAction.name.strings */; };
+		E1DAFAFC07007BA500FAFE2A /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFADD07007BA400FAFE2A /* Localizable.strings */; };
+		E1DAFB0107007BA500FAFE2A /* MusicAlbumBrowserIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAE507007BA400FAFE2A /* MusicAlbumBrowserIcon.png */; };
+		E1DAFB0207007BA500FAFE2A /* MusicArtistBrowserIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAE607007BA400FAFE2A /* MusicArtistBrowserIcon.png */; };
+		E1DAFB0307007BA500FAFE2A /* MusicComposerBrowserIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAE707007BA400FAFE2A /* MusicComposerBrowserIcon.png */; };
+		E1DAFB0407007BA500FAFE2A /* MusicGenreBrowserIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAE807007BA400FAFE2A /* MusicGenreBrowserIcon.png */; };
+		E1DAFB0507007BA500FAFE2A /* MusicLibraryPlaylistIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAE907007BA400FAFE2A /* MusicLibraryPlaylistIcon.icns */; };
+		E1DAFB0807007BA500FAFE2A /* MusicPlaylistIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAEC07007BA400FAFE2A /* MusicPlaylistIcon.icns */; };
+		E1DAFB0907007BA500FAFE2A /* MusicPurchasedMusicPlaylistIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAED07007BA400FAFE2A /* MusicPurchasedMusicPlaylistIcon.icns */; };
+		E1DAFB0A07007BA500FAFE2A /* MusicQuicksilverPlaylistIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAEE07007BA400FAFE2A /* MusicQuicksilverPlaylistIcon.icns */; };
+		E1DAFB0B07007BA500FAFE2A /* MusicSmartPlaylistIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = E1DAFAEF07007BA400FAFE2A /* MusicSmartPlaylistIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7FA20E780C6E4F0F00630971 /* QSMusicDefines.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QSMusicDefines.h; sourceTree = "<group>"; };
+		8D1AC9740486D14A00FE50C9 /* Music Plugin.qsplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Music Plugin.qsplugin"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D404BE071472C83200B570AF /* ScriptingBridge.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScriptingBridge.framework; path = System/Library/Frameworks/ScriptingBridge.framework; sourceTree = SDKROOT; };
+		D41DBC4E1520C11600AB06B1 /* EqualizerIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = EqualizerIcon.png; sourceTree = "<group>"; };
+		D4239675148564800072DE1F /* QSMusicPrefPane.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = QSMusicPrefPane.xib; sourceTree = "<group>"; };
+		D4290D1327D1B06700C46E46 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = ../en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D4290D1427D1B06700C46E46 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = ../en.lproj/QSAction.commandFormat.strings; sourceTree = "<group>"; };
+		D4290D1527D1B06700C46E46 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = ../en.lproj/QSAction.name.strings; sourceTree = "<group>"; };
+		D4290D1627D1B06700C46E46 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = ../en.lproj/QSPreset.name.strings; sourceTree = "<group>"; };
+		D431C59917A7F9D60005D5F8 /* QSMusicSelectionSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QSMusicSelectionSource.h; sourceTree = "<group>"; };
+		D431C59A17A7F9D60005D5F8 /* QSMusicSelectionSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QSMusicSelectionSource.m; sourceTree = "<group>"; };
+		D47588DE27D1BA570060356C /* MusicKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MusicKit.framework; path = System/Library/Frameworks/MusicKit.framework; sourceTree = SDKROOT; };
+		D47588E227D1BAB20060356C /* QSFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = QSFoundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D483ACA61A2EC36B00BD8152 /* airplay.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = airplay.png; sourceTree = "<group>"; };
+		D4A1BF7A27D1A88D00E51916 /* Music.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Music.h; sourceTree = SOURCE_ROOT; };
+		D4A4664F15A1E99B001A5A4E /* Common.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Common.xcconfig; sourceTree = "<group>"; };
+		D4A4665015A1E99B001A5A4E /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		D4A4665115A1E99B001A5A4E /* Developer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Developer.xcconfig; sourceTree = "<group>"; };
+		D4A4665215A1E99B001A5A4E /* QSPlugIn.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = QSPlugIn.xcconfig; sourceTree = "<group>"; };
+		D4A4665515A1E99B001A5A4E /* Quicksilver.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Quicksilver.pch; sourceTree = "<group>"; };
+		D4A4665615A1E99B001A5A4E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		D4CE66811489618C009D2494 /* MusicStop.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicStop.icns; sourceTree = "<group>"; };
+		D4CE66821489618C009D2494 /* MusicPrevious.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicPrevious.icns; sourceTree = "<group>"; };
+		D4CE66831489618C009D2494 /* MusicPlay-Pause.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = "MusicPlay-Pause.icns"; sourceTree = "<group>"; };
+		D4CE66841489618C009D2494 /* MusicPlay.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicPlay.icns; sourceTree = "<group>"; };
+		D4CE66851489618C009D2494 /* MusicPause.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicPause.icns; sourceTree = "<group>"; };
+		D4CE66861489618C009D2494 /* MusicNext.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicNext.icns; sourceTree = "<group>"; };
+		E1B9F7E707A2B18600B4017B /* QSMusicDatabase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QSMusicDatabase.h; sourceTree = "<group>"; };
+		E1B9F7E807A2B18600B4017B /* QSMusicDatabase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QSMusicDatabase.m; sourceTree = "<group>"; };
+		E1B9F7ED07A2B21A00B4017B /* QSMusicActionProvider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QSMusicActionProvider.h; sourceTree = "<group>"; };
+		E1B9F7EE07A2B21A00B4017B /* QSMusicActionProvider.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QSMusicActionProvider.m; sourceTree = "<group>"; };
+		E1B9FA0F07A2C76300B4017B /* QSMusicBridge.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QSMusicBridge.h; sourceTree = "<group>"; };
+		E1B9FA1007A2C76300B4017B /* QSMusicBridge.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QSMusicBridge.m; sourceTree = "<group>"; };
+		E1DAFAD407007BA400FAFE2A /* QSMusicPrefPane.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = QSMusicPrefPane.h; sourceTree = "<group>"; };
+		E1DAFAD507007BA400FAFE2A /* QSMusicPrefPane.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = QSMusicPrefPane.m; sourceTree = "<group>"; };
+		E1DAFAD607007BA400FAFE2A /* QSMusicSource.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = QSMusicSource.h; sourceTree = "<group>"; };
+		E1DAFAD707007BA400FAFE2A /* QSMusicSource.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = QSMusicSource.m; sourceTree = "<group>"; };
+		E1DAFAE107007BA400FAFE2A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E1DAFAE507007BA400FAFE2A /* MusicAlbumBrowserIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MusicAlbumBrowserIcon.png; sourceTree = "<group>"; };
+		E1DAFAE607007BA400FAFE2A /* MusicArtistBrowserIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MusicArtistBrowserIcon.png; sourceTree = "<group>"; };
+		E1DAFAE707007BA400FAFE2A /* MusicComposerBrowserIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MusicComposerBrowserIcon.png; sourceTree = "<group>"; };
+		E1DAFAE807007BA400FAFE2A /* MusicGenreBrowserIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MusicGenreBrowserIcon.png; sourceTree = "<group>"; };
+		E1DAFAE907007BA400FAFE2A /* MusicLibraryPlaylistIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicLibraryPlaylistIcon.icns; sourceTree = "<group>"; };
+		E1DAFAEC07007BA400FAFE2A /* MusicPlaylistIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicPlaylistIcon.icns; sourceTree = "<group>"; };
+		E1DAFAED07007BA400FAFE2A /* MusicPurchasedMusicPlaylistIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicPurchasedMusicPlaylistIcon.icns; sourceTree = "<group>"; };
+		E1DAFAEE07007BA400FAFE2A /* MusicQuicksilverPlaylistIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicQuicksilverPlaylistIcon.icns; sourceTree = "<group>"; };
+		E1DAFAEF07007BA400FAFE2A /* MusicSmartPlaylistIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = MusicSmartPlaylistIcon.icns; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D1AC96E0486D14A00FE50C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D47588E327D1BAB20060356C /* QSFoundation.framework in Frameworks */,
+				D47588DF27D1BA570060356C /* MusicKit.framework in Frameworks */,
+				D404BE081472C83200B570AF /* ScriptingBridge.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0259C574FE90428111CA0C5A /* Music */ = {
+			isa = PBXGroup;
+			children = (
+				D4A4664E15A1E99B001A5A4E /* Configuration */,
+				7FA20E780C6E4F0F00630971 /* QSMusicDefines.h */,
+				E1DAFACF07007BA400FAFE2A /* Code */,
+				E1DAFAD807007BA400FAFE2A /* Localized */,
+				E1DAFAE107007BA400FAFE2A /* Info.plist */,
+				E1DAFAE207007BA400FAFE2A /* Resources */,
+				1ED78706FE9D4A0611CA0C5A /* Products */,
+				2E58F364FFB232C311CA0CBA /* Frameworks */,
+			);
+			name = Music;
+			sourceTree = "<group>";
+		};
+		1ED78706FE9D4A0611CA0C5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D1AC9740486D14A00FE50C9 /* Music Plugin.qsplugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E58F364FFB232C311CA0CBA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D47588E227D1BAB20060356C /* QSFoundation.framework */,
+				D47588DE27D1BA570060356C /* MusicKit.framework */,
+				D404BE071472C83200B570AF /* ScriptingBridge.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D4A4664E15A1E99B001A5A4E /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				D4A4664F15A1E99B001A5A4E /* Common.xcconfig */,
+				D4A4665015A1E99B001A5A4E /* Debug.xcconfig */,
+				D4A4665115A1E99B001A5A4E /* Developer.xcconfig */,
+				D4A4665215A1E99B001A5A4E /* QSPlugIn.xcconfig */,
+				D4A4665515A1E99B001A5A4E /* Quicksilver.pch */,
+				D4A4665615A1E99B001A5A4E /* Release.xcconfig */,
+			);
+			name = Configuration;
+			path = /private/tmp/QS/Configuration;
+			sourceTree = "<absolute>";
+		};
+		E1DAFACF07007BA400FAFE2A /* Code */ = {
+			isa = PBXGroup;
+			children = (
+				D4A1BF7A27D1A88D00E51916 /* Music.h */,
+				E1B9FA0F07A2C76300B4017B /* QSMusicBridge.h */,
+				E1B9FA1007A2C76300B4017B /* QSMusicBridge.m */,
+				E1B9F7ED07A2B21A00B4017B /* QSMusicActionProvider.h */,
+				E1B9F7EE07A2B21A00B4017B /* QSMusicActionProvider.m */,
+				E1B9F7E707A2B18600B4017B /* QSMusicDatabase.h */,
+				E1B9F7E807A2B18600B4017B /* QSMusicDatabase.m */,
+				E1DAFAD407007BA400FAFE2A /* QSMusicPrefPane.h */,
+				E1DAFAD507007BA400FAFE2A /* QSMusicPrefPane.m */,
+				E1DAFAD607007BA400FAFE2A /* QSMusicSource.h */,
+				E1DAFAD707007BA400FAFE2A /* QSMusicSource.m */,
+				D431C59917A7F9D60005D5F8 /* QSMusicSelectionSource.h */,
+				D431C59A17A7F9D60005D5F8 /* QSMusicSelectionSource.m */,
+			);
+			path = Code;
+			sourceTree = "<group>";
+		};
+		E1DAFAD807007BA400FAFE2A /* Localized */ = {
+			isa = PBXGroup;
+			children = (
+				E1DAFAD907007BA400FAFE2A /* QSAction.commandFormat.strings */,
+				E1DAFADB07007BA400FAFE2A /* QSAction.name.strings */,
+				E1DAFADD07007BA400FAFE2A /* Localizable.strings */,
+				E1DAFADF07007BA400FAFE2A /* QSPreset.name.strings */,
+			);
+			name = Localized;
+			path = English.lproj;
+			sourceTree = "<group>";
+		};
+		E1DAFAE207007BA400FAFE2A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D483ACA61A2EC36B00BD8152 /* airplay.png */,
+				D41DBC4E1520C11600AB06B1 /* EqualizerIcon.png */,
+				D4239675148564800072DE1F /* QSMusicPrefPane.xib */,
+				E1DAFAE507007BA400FAFE2A /* MusicAlbumBrowserIcon.png */,
+				E1DAFAE607007BA400FAFE2A /* MusicArtistBrowserIcon.png */,
+				E1DAFAE707007BA400FAFE2A /* MusicComposerBrowserIcon.png */,
+				E1DAFAE807007BA400FAFE2A /* MusicGenreBrowserIcon.png */,
+				E1DAFAE907007BA400FAFE2A /* MusicLibraryPlaylistIcon.icns */,
+				E1DAFAEC07007BA400FAFE2A /* MusicPlaylistIcon.icns */,
+				E1DAFAED07007BA400FAFE2A /* MusicPurchasedMusicPlaylistIcon.icns */,
+				E1DAFAEE07007BA400FAFE2A /* MusicQuicksilverPlaylistIcon.icns */,
+				E1DAFAEF07007BA400FAFE2A /* MusicSmartPlaylistIcon.icns */,
+				D4CE66811489618C009D2494 /* MusicStop.icns */,
+				D4CE66821489618C009D2494 /* MusicPrevious.icns */,
+				D4CE66831489618C009D2494 /* MusicPlay-Pause.icns */,
+				D4CE66841489618C009D2494 /* MusicPlay.icns */,
+				D4CE66851489618C009D2494 /* MusicPause.icns */,
+				D4CE66861489618C009D2494 /* MusicNext.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D1AC9600486D14A00FE50C9 /* Music Plugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F07AE0D085E432600E2AFC4 /* Build configuration list for PBXNativeTarget "Music Plugin" */;
+			buildPhases = (
+				8D1AC9660486D14A00FE50C9 /* Resources */,
+				8D1AC96A0486D14A00FE50C9 /* Sources */,
+				8D1AC96E0486D14A00FE50C9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Music Plugin";
+			productInstallPath = "$(HOME)/Developer/Palettes";
+			productName = Music;
+			productReference = 8D1AC9740486D14A00FE50C9 /* Music Plugin.qsplugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0259C573FE90428111CA0C5A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					8D1AC9600486D14A00FE50C9 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 7F07AE11085E432600E2AFC4 /* Build configuration list for PBXProject "QSMusic" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0259C574FE90428111CA0C5A /* Music */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D1AC9600486D14A00FE50C9 /* Music Plugin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D1AC9660486D14A00FE50C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1DAFAFA07007BA400FAFE2A /* QSAction.commandFormat.strings in Resources */,
+				E1DAFAFB07007BA400FAFE2A /* QSAction.name.strings in Resources */,
+				E1DAFAFC07007BA500FAFE2A /* Localizable.strings in Resources */,
+				E1DAFB0107007BA500FAFE2A /* MusicAlbumBrowserIcon.png in Resources */,
+				E1DAFB0207007BA500FAFE2A /* MusicArtistBrowserIcon.png in Resources */,
+				E1DAFB0307007BA500FAFE2A /* MusicComposerBrowserIcon.png in Resources */,
+				E1DAFB0407007BA500FAFE2A /* MusicGenreBrowserIcon.png in Resources */,
+				E1DAFB0507007BA500FAFE2A /* MusicLibraryPlaylistIcon.icns in Resources */,
+				E1DAFB0807007BA500FAFE2A /* MusicPlaylistIcon.icns in Resources */,
+				E1DAFB0907007BA500FAFE2A /* MusicPurchasedMusicPlaylistIcon.icns in Resources */,
+				E1DAFB0A07007BA500FAFE2A /* MusicQuicksilverPlaylistIcon.icns in Resources */,
+				E1DAFB0B07007BA500FAFE2A /* MusicSmartPlaylistIcon.icns in Resources */,
+				E128E0EB070348F100B34075 /* QSPreset.name.strings in Resources */,
+				E1B9F7E907A2B18600B4017B /* QSMusicDatabase.h in Resources */,
+				E1B9F7EF07A2B21A00B4017B /* QSMusicActionProvider.h in Resources */,
+				E1B9FA1107A2C76300B4017B /* QSMusicBridge.h in Resources */,
+				D4239676148564800072DE1F /* QSMusicPrefPane.xib in Resources */,
+				D4CE66871489618C009D2494 /* MusicStop.icns in Resources */,
+				D4CE66881489618C009D2494 /* MusicPrevious.icns in Resources */,
+				D4CE66891489618C009D2494 /* MusicPlay-Pause.icns in Resources */,
+				D4CE668A1489618C009D2494 /* MusicPlay.icns in Resources */,
+				D483ACA71A2EC36B00BD8152 /* airplay.png in Resources */,
+				D4CE668B1489618C009D2494 /* MusicPause.icns in Resources */,
+				D4CE668C1489618C009D2494 /* MusicNext.icns in Resources */,
+				D41DBC4F1520C11600AB06B1 /* EqualizerIcon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D1AC96A0486D14A00FE50C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1DAFAF707007BA400FAFE2A /* QSMusicPrefPane.m in Sources */,
+				E1DAFAF907007BA400FAFE2A /* QSMusicSource.m in Sources */,
+				D431C59B17A7F9D60005D5F8 /* QSMusicSelectionSource.m in Sources */,
+				E1B9F7EA07A2B18600B4017B /* QSMusicDatabase.m in Sources */,
+				E1B9F7F007A2B21A00B4017B /* QSMusicActionProvider.m in Sources */,
+				E1B9FA1207A2C76300B4017B /* QSMusicBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		E1DAFAD907007BA400FAFE2A /* QSAction.commandFormat.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4290D1427D1B06700C46E46 /* en */,
+			);
+			name = QSAction.commandFormat.strings;
+			sourceTree = "<group>";
+		};
+		E1DAFADB07007BA400FAFE2A /* QSAction.name.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4290D1527D1B06700C46E46 /* en */,
+			);
+			name = QSAction.name.strings;
+			sourceTree = "<group>";
+		};
+		E1DAFADD07007BA400FAFE2A /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4290D1327D1B06700C46E46 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		E1DAFADF07007BA400FAFE2A /* QSPreset.name.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4290D1627D1B06700C46E46 /* en */,
+			);
+			name = QSPreset.name.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		7F07AE0F085E432600E2AFC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4A4665215A1E99B001A5A4E /* QSPlugIn.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blacktree.Quicksilver.QSMusicPlugIn;
+				PRODUCT_NAME = "Music Plugin";
+			};
+			name = Release;
+		};
+		7F07AE13085E432600E2AFC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4A4665615A1E99B001A5A4E /* Release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+			};
+			name = Release;
+		};
+		7FE2FB5F0C55A34E009CCF17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4A4665015A1E99B001A5A4E /* Debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+			};
+			name = Debug;
+		};
+		7FE2FB600C55A34E009CCF17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4A4665215A1E99B001A5A4E /* QSPlugIn.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blacktree.Quicksilver.QSMusicPlugIn;
+				PRODUCT_NAME = "Music Plugin";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7F07AE0D085E432600E2AFC4 /* Build configuration list for PBXNativeTarget "Music Plugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F07AE0F085E432600E2AFC4 /* Release */,
+				7FE2FB600C55A34E009CCF17 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7F07AE11085E432600E2AFC4 /* Build configuration list for PBXProject "QSMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F07AE13085E432600E2AFC4 /* Release */,
+				7FE2FB5F0C55A34E009CCF17 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0259C573FE90428111CA0C5A /* Project object */;
+}

@@ -1,0 +1,12 @@
+"QSMusicPlayItemAction" = "Play";
+"QSMusicAddToPlaylistAction" = "Add to Playlist…";
+"QSMusicRevealItem" = "Reveal in Music";
+"QSMusicOpenBookletAction" = "Open Booklet(s)";
+"QSMusicGetLyrics" = "Get Lyrics";
+"QSMusicToggleShuffle" = "Shuffle On/Off";
+"QSMusicToggleEnabled" = "Enable/Disable Track(s)";
+"QSMusicSelectEQPreset" = "Set EQ Preset";
+"QSMusicSelectAirPlayDevices" = "Select AirPlay Device(s)";
+"QSMusicDownloadAction" = "Download Track(s)";
+"QSMusicLoveAction" = "Love";
+"QSMusicDislikeAction" = "Dislike";

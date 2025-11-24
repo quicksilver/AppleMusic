@@ -1,0 +1,12 @@
+"QSMusicPlayItemAction" = "Play %@";
+"QSMusicAddToPlaylistAction" = "Add %@ to Playlist %@";
+"QSMusicRevealItem" = "Reveal %@ in Music";
+"QSMusicOpenBookletAction" = "Open Booklet(s) for %@";
+"QSMusicGetLyrics" = "Get Lyrics for %@";
+"QSMusicToggleShuffle" = "Toggle Shuffle for %@";
+"QSMusicToggleEnabled" = "Enable/Disable %@";
+"QSMusicSelectEQPreset" = "Set Music EQ to %@";
+"QSMusicSelectAirPlayDevices" = "Send Music output to %@";
+"QSMusicDownloadAction" = "Download %@";
+"QSMusicLoveAction" = "I Love %@";
+"QSMusicDislikeAction" = "I don’t like %@";
